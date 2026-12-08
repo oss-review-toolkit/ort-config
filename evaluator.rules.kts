@@ -1672,7 +1672,8 @@ fun RuleSet.vulnerabilityWithHighSeverityInDependencyRule() = packageRule("HIGH_
         -isExcluded()
         +AnyOf(
             hasVulnerability(scoreThreshold, "CVSS2"),
-            hasVulnerability(scoreThreshold, "CVSS3")
+            hasVulnerability(scoreThreshold, "CVSS3"),
+            hasVulnerability(scoreThreshold, "CVSS4")
         )
     }
 
