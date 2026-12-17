@@ -1,0 +1,23 @@
+---
+id: "Crate::simdutf8:0.1.5"
+source_artifact_url: "https://crates.io/api/v1/crates/simdutf8/0.1.5/download"
+license_finding_curations:
+  - path: "simdutf8-0.1.5/README.md"
+    start_lines: "161"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'This code is dual-licensed under the [Apache License 2.0](...) and the [MIT License](...).', see \
+      https://docs.rs/crate/simdutf8/0.1.5/source/README.md#161."
+  - path: "simdutf8-0.1.5/README.md"
+    start_lines: "163"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'It is based on code distributed with simd-json.rs, the Rust port of simdjson, which is dual-licensed \
+      under the MIT license and Apache 2.0 license as well.', see \
+      https://docs.rs/crate/simdutf8/0.1.5/source/README.md#163."

@@ -1,0 +1,13 @@
+---
+id: "Crate::anyhow:1.0.105"
+source_artifact_url: "https://crates.io/api/v1/crates/anyhow/1.0.105/download"
+license_finding_curations:
+  - path: "anyhow-1.0.105/README.md"
+    start_lines: "166"
+    line_count: 13
+    detected_license: "Apache-2.0 WITH LLVM-exception AND NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on the license section, which states 'Licensed under either of Apache License, Version 2.0 or MIT license \
+      at your option.', see https://docs.rs/crate/anyhow/1.0.105/source/README.md#166."

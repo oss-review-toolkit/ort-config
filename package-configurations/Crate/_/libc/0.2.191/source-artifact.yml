@@ -1,0 +1,22 @@
+---
+id: "Crate::libc:0.2.191"
+source_artifact_url: "https://crates.io/api/v1/crates/libc/0.2.191/download"
+license_finding_curations:
+  - path: "libc-0.2.191/README.md"
+    start_lines: "69"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the heading 'This project is licensed under either of'. The licenses listed below it are detected \
+      separately, see https://docs.rs/crate/libc/0.2.191/source/README.md#69."
+  - path: "libc-0.2.191/README.md"
+    start_lines: "93"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'dual licensed as above, without any additional terms or conditions.' in the contribution clause, \
+      which refers to the dual license stated above it, see https://docs.rs/crate/libc/0.2.191/source/README.md#93."

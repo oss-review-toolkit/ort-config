@@ -1,0 +1,13 @@
+---
+id: "Crate::syn:3.0.10"
+source_artifact_url: "https://crates.io/api/v1/crates/syn/3.0.10/download"
+license_finding_curations:
+  - path: "syn-3.0.10/README.md"
+    start_lines: "284"
+    line_count: 13
+    detected_license: "Apache-2.0 WITH LLVM-exception AND NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on the license section, which states 'Licensed under either of Apache License, Version 2.0 or MIT license \
+      at your option.', see https://docs.rs/crate/syn/3.0.10/source/README.md#284."
