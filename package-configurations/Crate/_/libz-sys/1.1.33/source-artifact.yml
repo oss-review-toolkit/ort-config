@@ -1,0 +1,24 @@
+---
+id: "Crate::libz-sys:1.1.33"
+source_artifact_url: "https://crates.io/api/v1/crates/libz-sys/1.1.33/download"
+path_excludes:
+  - pattern: "libz-sys-1.1.33/src/zlib/contrib/**"
+    reason: "OTHER"
+    comment:
+      "Only contains the license files of the zlib contrib components dotzlib and minizip. Their sources are not part \
+      of the crate and build.rs never compiles anything from this directory."
+  - pattern: "libz-sys-1.1.33/src/zlib-ng/cmake/**"
+    reason: "BUILD_TOOL_OF"
+    comment:
+      "CMake scripts and an architecture detection program used only to configure the zlib-ng build. They are not \
+      part of the built library."
+license_finding_curations:
+  - path: "libz-sys-1.1.33/src/zlib/inffast.c"
+    start_lines: "12"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'Assembler code may have bugs -- use at your own risk' in a compiler message, see \
+      https://docs.rs/crate/libz-sys/1.1.33/source/src/zlib/inffast.c#12."
