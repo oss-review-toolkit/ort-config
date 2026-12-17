@@ -1,0 +1,22 @@
+---
+id: "Crate::windows-sys:0.61.2"
+source_artifact_url: "https://crates.io/api/v1/crates/windows-sys/0.61.2/download"
+license_finding_curations:
+  - path: "windows-sys-0.61.2/src/Windows/Win32/Graphics/Gdi/mod.rs"
+    start_lines: "1598"
+    line_count: 1
+    detected_license: "LGPL-2.0-or-later"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the struct field name in 'pub lgpl: LOGPALETTE,', see \
+      https://docs.rs/crate/windows-sys/0.61.2/source/src/Windows/Win32/Graphics/Gdi/mod.rs#1598."
+  - path: "windows-sys-0.61.2/src/Windows/Win32/UI/Shell/mod.rs"
+    start_lines: "5044"
+    line_count: 1
+    detected_license: "Noweb"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the constant name in 'pub const REST_NOWEB: RESTRICTIONS = 16777216i32;', see \
+      https://docs.rs/crate/windows-sys/0.61.2/source/src/Windows/Win32/UI/Shell/mod.rs#5044."
