@@ -1,0 +1,14 @@
+---
+id: "Crate::clap_derive:4.6.9"
+source_artifact_url: "https://crates.io/api/v1/crates/clap_derive/4.6.9/download"
+license_finding_curations:
+  - path: "clap_derive-4.6.9/src/**"
+    start_lines: "12"
+    line_count: 2
+    detected_license: "MIT-0"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'This work was derived from Structopt (...) which is licensed under the MIT/Apache 2.0 license.', \
+      which refers to the dual license Apache-2.0 OR MIT, see \
+      https://docs.rs/crate/clap_derive/4.6.9/source/src/lib.rs#12."
