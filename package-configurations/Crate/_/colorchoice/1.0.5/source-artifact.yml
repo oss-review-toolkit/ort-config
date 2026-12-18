@@ -1,0 +1,14 @@
+---
+id: "Crate::colorchoice:1.0.5"
+source_artifact_url: "https://crates.io/api/v1/crates/colorchoice/1.0.5/download"
+license_finding_curations:
+  - path: "colorchoice-1.0.5/README.md"
+    start_lines: "31"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'license, shall be dual-licensed as above, without any additional terms or' in the contribution \
+      clause, which refers to the dual license stated above it, see \
+      https://docs.rs/crate/colorchoice/1.0.5/source/README.md#31."

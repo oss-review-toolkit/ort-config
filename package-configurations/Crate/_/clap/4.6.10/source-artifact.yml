@@ -1,0 +1,13 @@
+---
+id: "Crate::clap:4.6.10"
+source_artifact_url: "https://crates.io/api/v1/crates/clap/4.6.10/download"
+license_finding_curations:
+  - path: "clap-4.6.10/README.md"
+    start_lines: "13"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'Dual-licensed under [Apache 2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT).', see \
+      https://docs.rs/crate/clap/4.6.10/source/README.md#13."

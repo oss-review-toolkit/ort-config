@@ -1,0 +1,13 @@
+---
+id: "Crate::regex-syntax:0.8.12"
+source_artifact_url: "https://crates.io/api/v1/crates/regex-syntax/0.8.12/download"
+license_finding_curations:
+  - path: "regex-syntax-0.8.12/Cargo.toml"
+    start_lines: "35"
+    line_count: 1
+    detected_license: "LicenseRef-scancode-unicode"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the file name 'LICENSE-UNICODE' in the include list of the package manifest, see \
+      https://docs.rs/crate/regex-syntax/0.8.12/source/Cargo.toml#35."

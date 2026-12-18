@@ -1,0 +1,6 @@
+---
+id: "Crate::git2:0.21.0"
+source_artifact_url: "https://crates.io/api/v1/crates/git2/0.21.0/download"
+path_excludes:
+  - pattern: "git2-0.21.0/examples/**"
+    reason: "EXAMPLE_OF"

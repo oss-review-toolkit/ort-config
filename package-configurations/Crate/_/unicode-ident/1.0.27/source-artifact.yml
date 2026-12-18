@@ -1,0 +1,44 @@
+---
+id: "Crate::unicode-ident:1.0.27"
+source_artifact_url: "https://crates.io/api/v1/crates/unicode-ident/1.0.27/download"
+license_finding_curations:
+  - path: "unicode-ident-1.0.27/README.md"
+    start_lines: "265"
+    line_count: 1
+    detected_license: "LicenseRef-scancode-unicode"
+    concluded_license: "Unicode-3.0"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'Unicode license', the text of a link to LICENSE-UNICODE. That file contains the Unicode License v3, \
+      as its title 'UNICODE LICENSE V3' and the license 'Unicode-3.0' declared in Cargo.toml show, see \
+      https://docs.rs/crate/unicode-ident/1.0.27/source/README.md#265."
+  - path: "unicode-ident-1.0.27/README.md"
+    start_lines: "268"
+    line_count: 3
+    detected_license: "Apache-2.0 OR BSD-3-Clause"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'is licensed under either of Apache License, Version 2.0 or MIT license at your option.', see \
+      https://docs.rs/crate/unicode-ident/1.0.27/source/README.md#268."
+  - path: "unicode-ident-1.0.27/README.md"
+    start_lines: "274"
+    line_count: 2
+    detected_license: "LicenseRef-scancode-unicode"
+    concluded_license: "Unicode-3.0"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'One must comply with the terms of both the Unicode License Agreement and either of the Apache license \
+      or MIT license'. The line names no version, but the license section refers to LICENSE-UNICODE, the only Unicode \
+      license in the crate. That file contains the Unicode License v3, as its title 'UNICODE LICENSE V3' and the \
+      license 'Unicode-3.0' declared in Cargo.toml show, see \
+      https://docs.rs/crate/unicode-ident/1.0.27/source/README.md#274."
+  - path: "unicode-ident-1.0.27/LICENSE-UNICODE"
+    start_lines: "3"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Unicode-3.0"
+    reason: "INCORRECT"
+    comment:
+      "Match on the heading 'COPYRIGHT AND PERMISSION NOTICE' of the license text in this file, whose title in line 1 \
+      is 'UNICODE LICENSE V3', see https://docs.rs/crate/unicode-ident/1.0.27/source/LICENSE-UNICODE#3."

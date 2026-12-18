@@ -1,0 +1,6 @@
+---
+id: "Crate::encoding_rs:0.8.44"
+source_artifact_url: "https://crates.io/api/v1/crates/encoding_rs/0.8.44/download"
+path_excludes:
+  - pattern: "encoding_rs-0.8.44/src/test_labels_names.rs"
+    reason: "TEST_OF"

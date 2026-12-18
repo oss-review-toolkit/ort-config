@@ -1,0 +1,13 @@
+---
+id: "Crate::itoa:1.0.19"
+source_artifact_url: "https://crates.io/api/v1/crates/itoa/1.0.19/download"
+license_finding_curations:
+  - path: "itoa-1.0.19/README.md"
+    start_lines: "64"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'be dual licensed as above, without any additional terms or conditions.' in the contribution clause, \
+      which refers to the dual license stated above it, see https://docs.rs/crate/itoa/1.0.19/source/README.md#64."

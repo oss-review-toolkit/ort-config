@@ -1,0 +1,13 @@
+---
+id: "Crate::core_detect:1.0.0"
+source_artifact_url: "https://crates.io/api/v1/crates/core_detect/1.0.0/download"
+license_finding_curations:
+  - path: "core_detect-1.0.0/README.md"
+    start_lines: "24"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'it uses the same copyright as Rust — MIT/Apache-2.0 dual license.', see \
+      https://docs.rs/crate/core_detect/1.0.0/source/README.md#24."

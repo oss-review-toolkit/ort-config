@@ -1,0 +1,13 @@
+---
+id: "Crate::serde-saphyr:3.0.0"
+source_artifact_url: "https://crates.io/api/v1/crates/serde-saphyr/3.0.0/download"
+license_finding_curations:
+  - path: "serde-saphyr-3.0.0/CONTRIBUTING.md"
+    start_lines: "5"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'Please note that this project is dual-licensed under MIT and Apache.', see \
+      https://docs.rs/crate/serde-saphyr/3.0.0/source/CONTRIBUTING.md#5."

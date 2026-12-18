@@ -1,0 +1,13 @@
+---
+id: "Crate::granit-parser:3.0.1"
+source_artifact_url: "https://crates.io/api/v1/crates/granit-parser/3.0.1/download"
+license_finding_curations:
+  - path: "granit-parser-3.0.1/README.md"
+    start_lines: "763"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the heading 'Licensed under either:'. The licenses listed below it are detected separately, see \
+      https://docs.rs/crate/granit-parser/3.0.1/source/README.md#763."

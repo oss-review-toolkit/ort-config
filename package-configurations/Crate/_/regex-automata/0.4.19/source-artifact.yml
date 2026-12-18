@@ -1,0 +1,13 @@
+---
+id: "Crate::regex-automata:0.4.19"
+source_artifact_url: "https://crates.io/api/v1/crates/regex-automata/0.4.19/download"
+license_finding_curations:
+  - path: "regex-automata-0.4.19/Cargo.toml"
+    start_lines: "35"
+    line_count: 1
+    detected_license: "LicenseRef-scancode-unicode"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the file name 'LICENSE-UNICODE' in the include list of the package manifest, see \
+      https://docs.rs/crate/regex-automata/0.4.19/source/Cargo.toml#35."

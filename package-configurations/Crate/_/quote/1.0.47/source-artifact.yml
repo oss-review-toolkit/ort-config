@@ -1,0 +1,23 @@
+---
+id: "Crate::quote:1.0.47"
+source_artifact_url: "https://crates.io/api/v1/crates/quote/1.0.47/download"
+license_finding_curations:
+  - path: "quote-1.0.47/README.md"
+    start_lines: "260"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "Apache-2.0 OR MIT"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'Licensed under either of Apache License, Version', the start of 'Licensed under either of Apache \
+      License, Version 2.0 or MIT license at your option.', see \
+      https://docs.rs/crate/quote/1.0.47/source/README.md#260."
+  - path: "quote-1.0.47/README.md"
+    start_lines: "269"
+    line_count: 1
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'be dual licensed as above, without any additional terms or conditions.' in the contribution clause, \
+      which refers to the dual license stated above it, see https://docs.rs/crate/quote/1.0.47/source/README.md#269."

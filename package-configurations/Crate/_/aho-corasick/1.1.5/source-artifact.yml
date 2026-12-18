@@ -1,0 +1,13 @@
+---
+id: "Crate::aho-corasick:1.1.5"
+source_artifact_url: "https://crates.io/api/v1/crates/aho-corasick/1.1.5/download"
+license_finding_curations:
+  - path: "aho-corasick-1.1.5/src/util/prefilter.rs"
+    start_lines: "612"
+    line_count: 1
+    detected_license: "NOASSERTION WITH NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on 'As a special exception, if we see a byte that' in a code comment describing the algorithm, see \
+      https://docs.rs/crate/aho-corasick/1.1.5/source/src/util/prefilter.rs#612."

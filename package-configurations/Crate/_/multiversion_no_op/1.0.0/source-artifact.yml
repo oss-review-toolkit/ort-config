@@ -1,0 +1,14 @@
+---
+id: "Crate::multiversion_no_op:1.0.0"
+source_artifact_url: "https://crates.io/api/v1/crates/multiversion_no_op/1.0.0/download"
+license_finding_curations:
+  - path: "multiversion_no_op-1.0.0/COPYRIGHT"
+    start_lines: "11"
+    line_count: 5
+    detected_license: "NOASSERTION"
+    concluded_license: "NONE"
+    reason: "INCORRECT"
+    comment:
+      "Match on the warranty disclaimer 'Unless required by applicable law or agreed to in writing, software \
+      distributed under the Licenses is distributed on an AS IS BASIS'. Apache-2.0 and MIT are detected separately \
+      above it, see https://docs.rs/crate/multiversion_no_op/1.0.0/source/COPYRIGHT#11."
